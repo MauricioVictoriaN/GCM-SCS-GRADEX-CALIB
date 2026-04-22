@@ -16,4 +16,4 @@ Este repositorio contiene el código en R para la calibración del Número de Cu
 Este repositorio es **PRIVADO** y contiene propiedad intelectual en proceso de revisión por pares para su publicación científica.
 
 ## Licencia y Autoría
-© 2024 Mauricio Javier Victoria Niño. Todos los derechos reservados. El código fuente se liberará tras la aceptación del artículo asociado.
+© 2026 Mauricio Javier Victoria Niño. Todos los derechos reservados. El código fuente se liberará tras la aceptación del artículo asociado.
